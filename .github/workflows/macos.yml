@@ -2,9 +2,9 @@ name: Build dependencies for Ipe on MacOS with Intel processor
 on: workflow_dispatch
 jobs:
   Build:
-    runs-on: macos-latest
+    runs-on: macos-26-intel
     env:
-      OSXTARGET: -mmacosx-version-min=10.10 -target x86_64-apple-macos10.10
+      OSXTARGET: -mmacosx-version-min=11.00 -target x86_64-apple-macos11
     steps:
       - name: Check out repository code
         uses: actions/checkout@v4
